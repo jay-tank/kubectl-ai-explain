@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.coverage
+
+# Environment / secrets — never commit real keys
+.env
+.env.*
+!.env.example
+
+# Editors
+.idea/
+.vscode/
+
+# Local-only metadata record — never push to GitHub
+DETAILS.md
