@@ -1,0 +1,16 @@
+{
+  "items": [
+    {
+      "type": "Warning",
+      "reason": "BackOff",
+      "message": "Back-off restarting failed container app",
+      "count": 5
+    },
+    {
+      "type": "Normal",
+      "reason": "Pulled",
+      "message": "Container image already present on machine",
+      "count": 1
+    }
+  ]
+}

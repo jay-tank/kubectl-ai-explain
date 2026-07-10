@@ -1,0 +1,22 @@
+{
+  "metadata": { "name": "my-app-6b9c7d", "namespace": "default" },
+  "status": {
+    "phase": "Running",
+    "containerStatuses": [
+      {
+        "name": "app",
+        "ready": false,
+        "restartCount": 7,
+        "state": {
+          "waiting": {
+            "reason": "CrashLoopBackOff",
+            "message": "back-off 5m0s restarting failed container"
+          }
+        },
+        "lastState": {
+          "terminated": { "exitCode": 1, "reason": "Error" }
+        }
+      }
+    ]
+  }
+}
